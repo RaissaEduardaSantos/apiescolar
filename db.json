@@ -1,0 +1,84 @@
+{
+ "escolar":[
+  {
+    "id": 205,
+    "nome": "Química Orgânica",
+    "professor": "Profa. Ana Mendes",
+    "area_conhecimento": "Ciências da Natureza",
+    "carga_horaria_semanal": 5,
+    "ementa": "Estudo das estruturas, propriedades e reações de compostos baseados em carbono, com foco em hidrocarbonetos e funções orgânicas."
+  },
+  {
+    "id": 206,
+    "nome": "Física Mecânica",
+    "professor": "Prof. Carlos Ribeiro",
+    "area_conhecimento": "Ciências da Natureza",
+    "carga_horaria_semanal": 4,
+    "ementa": "Introdução aos princípios da mecânica clássica, incluindo cinemática, dinâmica e leis de Newton."
+  },
+  {
+    "id": 207,
+    "nome": "Álgebra Linear",
+    "professor": "Profa. Juliana Costa",
+    "area_conhecimento": "Matemática",
+    "carga_horaria_semanal": 5,
+    "ementa": "Estudo de vetores, matrizes, determinantes, sistemas lineares e transformações lineares."
+  },
+  {
+    "id": 208,
+    "nome": "História do Brasil",
+    "professor": "Prof. Marcelo Fernandes",
+    "area_conhecimento": "Ciências Humanas",
+    "carga_horaria_semanal": 3,
+    "ementa": "Análise dos principais acontecimentos e processos históricos do Brasil desde o período colonial até a atualidade."
+  },
+  {
+    "id": 209,
+    "nome": "Literatura Brasileira",
+    "professor": "Profa. Renata Alves",
+    "area_conhecimento": "Linguagens",
+    "carga_horaria_semanal": 4,
+    "ementa": "Estudo das principais escolas literárias brasileiras, autores e obras de relevância histórica e cultural."
+  },
+  {
+    "id": 210,
+    "nome": "Programação em Python",
+    "professor": "Prof. Eduardo Martins",
+    "area_conhecimento": "Tecnologia da Informação",
+    "carga_horaria_semanal": 6,
+    "ementa": "Introdução à lógica de programação, estruturas de dados, funções e bibliotecas utilizando a linguagem Python."
+  },
+  {
+    "id": 211,
+    "nome": "Biologia Celular",
+    "professor": "Profa. Camila Rocha",
+    "area_conhecimento": "Ciências da Natureza",
+    "carga_horaria_semanal": 5,
+    "ementa": "Análise da estrutura e funcionamento das células, organelas, ciclo celular e processos metabólicos."
+  },
+  {
+    "id": 212,
+    "nome": "Geografia Econômica",
+    "professor": "Prof. André Lima",
+    "area_conhecimento": "Ciências Humanas",
+    "carga_horaria_semanal": 3,
+    "ementa": "Estudo das atividades econômicas e sua relação com o espaço geográfico, globalização e desenvolvimento regional."
+  },
+  {
+    "id": 213,
+    "nome": "Educação Física e Saúde",
+    "professor": "Profa. Larissa Duarte",
+    "area_conhecimento": "Saúde e Bem-Estar",
+    "carga_horaria_semanal": 2,
+    "ementa": "Práticas de atividade física, promoção da saúde, qualidade de vida e prevenção de doenças."
+  },
+  {
+    "id": 214,
+    "nome": "Sociologia Contemporânea",
+    "professor": "Prof. Felipe Oliveira",
+    "area_conhecimento": "Ciências Humanas",
+    "carga_horaria_semanal": 3,
+    "ementa": "Discussão de teorias sociológicas contemporâneas, análise de instituições sociais e suas transformações no século XXI."
+  }
+ ]
+}
